@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: 
+Sitemap: https://thaikaffirlimeleaf.netlify.app/sitemap.xml

@@ -1,0 +1,152 @@
+Detailed information on the processing of Personal Data
+Analytics
+The services contained in this section enable the Owner to monitor and analyze web traffic and can be used to keep track of User behavior.
+
+Google LLC
+Google Analytics 4
+Company:Google LLC
+
+Place of processing:United States
+
+Personal Data processed:number of Users +3
+
+Google Analytics 4 is a web analysis service provided by Google LLC (“Google”). Google utilizes the Data collected to track and examine the use of this Application, to prepare reports on its activities and share them with other Google services. Google may use the Data collected to contextualize and personalize the ads of its own advertising network. In Google Analytics 4, IP addresses are used at collection time and then discarded before Data is logged in any data center or server. Users can learn more by consulting Google’s official documentation.
+
+In order to understand Google's use of Data, consult their partner policy and their Business Data page.
+
+Personal Data processed:
+number of Users
+session statistics
+Trackers
+Usage Data
+Service provided by:
+Google LLC (United States) – Privacy Policy – Opt out
+Contacting the User
+
+this Application
+Contact form
+Company:this Application
+
+Personal Data processed:email address +1
+
+By completing the contact form with their information, the User authorizes this Application to use these details to respond to the inquiries (like quotes, and any other requests).
+
+Personal Data processed:
+email address
+Usage Data
+Service provided by:
+this Application
+Displaying content from external platforms
+This type of service allows you to view content hosted on external platforms directly from the pages of this Application and interact with them. Such services are often referred to as widgets, which are small elements placed on a website or app. They provide specific information or perform a particular function and often allow for user interaction.
+This type of service might still collect web traffic data for the pages where the service is installed, even when Users do not use it.
+
+Google LLC
+Google Fonts
+Company:Google LLC
+
+Place of processing:United States
+
+Personal Data processed:Trackers +1
+
+Google Fonts is a typeface visualization service provided by Google LLC that allows this Application to incorporate content of this kind on its pages.
+
+Personal Data processed:
+Trackers
+Usage Data
+Service provided by:
+Google LLC (United States) – Privacy Policy
+
+Hosting and backend infrastructure
+This type of service has the purpose of hosting Data and files that enable this Application to run and be distributed or to provide a ready-made infrastructure to run specific features or parts of this Application.
+
+Some services among those listed below, if any, may work through geographically distributed servers, making it difficult to determine the actual location where the Personal Data are stored.
+
+Netlify, Inc.
+Netlify
+Company:Netlify, Inc.
+
+Place of processing:United States
+
+Personal Data processed:Usage Data
+
+Netlify is a hosting service provided by Netlify, Inc.
+
+Facebook permissions asked by this Application
+This Application may ask for some Facebook permissions allowing it to perform actions with the User's Facebook account and to retrieve information, including Personal Data, from it. This service allows this Application to connect with the User's account on the Facebook social network, provided by Facebook Inc.
+For more information about the following permissions, refer to the Facebook permissions documentation and to the Facebook privacy policy.
+
+The permissions asked are the following:
+
+Basic information
+By default, this includes certain User’s Data such as id, name, picture, gender, and their locale. Certain connections of the User, such as the Friends, are also available. If the User has made more of their Data public, more information will be available.
+
+device information
+Email
+Provides access to the User's primary email address.
+
+Trackers
+Tracker indicates any technology - e.g Cookies, unique identifiers, web beacons, embedded scripts, e-tags and fingerprinting - that enables the tracking of Users, for example by accessing or storing information on the User’s device.
+
+Usage Data
+Detailed information on the processing of Personal Data
+Access to third-party accounts
+This type of service allows this Application to access Data from your account on a third-party service and perform actions with it.
+These services are not activated automatically, but require explicit authorization by the User.
+
+Meta Platforms, Inc.
+Facebook account access
+Company:Meta Platforms, Inc.
+
+Place of processing:United States
+
+Permissions asked:device information +3
+
+This service allows this Application to connect with the User's account on the Facebook social network, provided by Meta Platforms, Inc.
+
+Permissions asked:
+device information
+Email
+Trackers
+Usage Data
+Service provided by:
+Meta Platforms, Inc. (United States) – Privacy Policy – Opt out
+
+Contacting the User
+
+this Application
+Contact form
+Company:this Application
+
+Personal Data processed:email address +1
+
+By completing the contact form with their information, the User authorizes this Application to use these details to respond to the inquiries (like quotes, and any other requests).
+
+Personal Data processed:
+email address
+Usage Data
+Service provided by:
+this Application
+Displaying content from external platforms
+This type of service allows you to view content hosted on external platforms directly from the pages of this Application and interact with them. Such services are often referred to as widgets, which are small elements placed on a website or app. They provide specific information or perform a particular function and often allow for user interaction.
+This type of service might still collect web traffic data for the pages where the service is installed, even when Users do not use it.
+
+Meta Platforms, Inc.
+Instagram Widget
+Company:Meta Platforms, Inc.
+
+Place of processing:United States
+
+Personal Data processed:Trackers +1
+
+Instagram is an image visualization service provided by Meta Platforms, Inc. that allows this Application to incorporate content of this kind on its pages.
+
+Personal Data processed:
+Trackers
+Usage Data
+Service provided by:
+Meta Platforms, Inc. (United States) – Privacy Policy
+
+Personal Data processed:
+Usage Data
+Service provided by:
+Netlify, Inc. (United States) – Privacy Policy

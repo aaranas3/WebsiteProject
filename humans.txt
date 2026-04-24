@@ -1,0 +1,44 @@
+humans.txt (for thaikaffirlimeleaf.netlify.app)
+
+
+/* TEAM */
+
+Developer: Arjun Aranas
+Role: Developer, Content creator, Designer
+Email: thaikaffirlimeleaf@gmail.com
+
+
+/* Thanks */
+
+Template Designer: Markis Day
+Reciprical Link Partner: Jennifer Luong, Joanna Bacaoco
+
+
+/* TECHNOLOGY */
+
+Built With: Visual Studio Code, XML-sitemaps, Office 365, Deepseek, Grammarly, Ninja Keywords Analysis, Iubenda Privacy tool, HTML, CSS, Javascript, Jason
+
+Used With: Google Analytics, Search Console, Mailchimp, Squoosh, Pixabay, Unsplash, Canva, Microsoft image editor
+
+Web Technologies
+
+
+/* FEATURES */
+Mobile first approach, responsive site.
+Using HTML, CSS, Javascript, XML, Jason
+Javascript Navigation
+
+
+/* COPYRIGHT */
+
+Copyright (2026) Thai Kaffir Lime Leaf — All rights reserved.
+
+
+/* COMMUNICATION */
+
+Contact: thaikaffirlimeleaf@gmail.com
+
+
+/* A MESSAGE TO THE INTERNET */
+
+A simple guide to kaffir (makrut) lime leaf’s aromatic citrus flavor and uses in Southeast Asian cooking.
